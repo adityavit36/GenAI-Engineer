@@ -1,0 +1,14 @@
+@"
+# Environment files
+.env
+*.env
+**/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local/generated RAG files
+docuchat-rag/backend/faiss_index/
+docuchat-rag/backend/uploaded_docs/
+"@ | Set-Content .gitignore
